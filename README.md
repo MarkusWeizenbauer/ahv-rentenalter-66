@@ -19,6 +19,8 @@ bleiben unverändert; dieses Repository enthält nur Steuerskripte, Szenario und
 
 ➡ **[Ausführlicher Vergleich OpenAHV – BSV](docs/vergleich_openahv_bsv.md)**
 
+➡ **[Wie realistisch sind die Modelle?](docs/realismus.md)**: alte BSV-Prognosen gegen die echte AHV-Rechnung, Einnahmen Posten für Posten, Annahmen gegen die Wirklichkeit.
+
 ![Vergleich](results/vergleich_openahv_bsv.png)
 
 ## Rentenalter 66 im BSV-Basismodell 2025
@@ -106,6 +108,7 @@ Zwei Hinweise zum BSV-Code:
 ## Weitere Unterlagen
 
 - [Vergleich OpenAHV – BSV](docs/vergleich_openahv_bsv.md): Basis und Rentenalter 66 in OpenAHV, BSV-Basismodell 2025, BSV-Code 2024 und BSV-Finanzperspektiven 2026.
+- [Realismus-Check](docs/realismus.md): Trefferquote der BSV-Prognosen 2016–2022, Herkunft der Mehreinnahmen von OpenAHV, Annahmen im Vergleich mit Ist-Werten.
 - [Vergleich BSV-Code 2024 vs. 2025](docs/vergleich_bsv_2024_2025.md): was sich zwischen
   dem Code vom September 2024 (inoffizielle Kopie:
   [Hullow/AHV-AVS-budget](https://github.com/Hullow/AHV-AVS-budget)) und dem Basismodell
