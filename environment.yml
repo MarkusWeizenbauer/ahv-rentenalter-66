@@ -1,0 +1,19 @@
+name: ahv-basismodell
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.5
+  - r-tidyverse
+  - r-readxl
+  - r-rsample
+  - r-broom
+  - r-strucchange
+  - r-gower
+  - r-mass
+  - r-rpart
+  - c-compiler
+  - llvm-openmp
+# Danach in R (simputation fehlt auf conda-forge; 0.2.7 braucht weniger Abhängigkeiten
+# als 0.2.9 und reicht, weil das Modell nur impute_lm verwendet):
+#   install.packages("https://cloud.r-project.org/src/contrib/Archive/simputation/simputation_0.2.7.tar.gz",
+#                    repos = NULL, type = "source")

@@ -1,0 +1,2 @@
+Can't select columns that don't exist.
+✖ Column `s` doesn't exist.
