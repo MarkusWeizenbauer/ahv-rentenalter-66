@@ -1,0 +1,23 @@
+# Szenario «Rentenalter 66» für OpenAHV (openahv/ahv-modell), zum Vergleich mit dem
+# BSV-Basismodell 2025: Frauen und Männer ab 2030 um 3 Monate pro Jahr auf 66 (2033).
+# Kein amtliches Szenario, keine Reformvorlage.
+
+schema_version: 1
+id: rentenalter_66
+label: "Rentenalter 66 ab 2033 (Frauen und Männer)"
+description: >-
+  Referenzalter für Männer und Frauen ab 2030 um drei Monate pro Jahr erhöht, 66 Jahre ab 2033.
+  Gleicher Verlauf wie im Vergleichslauf mit dem BSV-Basismodell 2025.
+based_on: base
+
+overrides:
+  reference_age_men:
+    path: {2029: 65.0, 2033: 66.0}
+    sources:
+      - {id: ahvg_2026, at: "Art. 21 Abs. 1, S. 15 (Referenzalter 65, Ausgangswert)"}
+    rationale: Vergleichsszenario Rentenalter 66, linear von 65 (2029) auf 66 (2033).
+  reference_age_women:
+    path: {2029: 65.0, 2033: 66.0}
+    sources:
+      - {id: ahvg_2026, at: "Art. 21 Abs. 1, S. 15 (Referenzalter 65, Ausgangswert)"}
+    rationale: Vergleichsszenario Rentenalter 66, linear von 65 (2029) auf 66 (2033).

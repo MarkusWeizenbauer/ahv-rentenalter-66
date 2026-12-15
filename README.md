@@ -1,11 +1,27 @@
 # AHV: Was spart ein Rentenalter 66?
 
 Szenariorechnung mit dem **offiziellen Basismodell der AHV-Ausgaben** des Bundesamts für
-Sozialversicherungen (BSV), Stand September 2025. Der BSV-Code bleibt unverändert; dieses
-Repository enthält nur ein Steuerskript, die Ergebnisse und einen Vergleich mit dem
-früheren BSV-Code von 2024.
+Sozialversicherungen (BSV), Stand September 2025, und Vergleich mit dem offenen Modell
+[**OpenAHV**](https://github.com/openahv/ahv-modell) sowie dem BSV-Code von 2024. Die Modelle selbst
+bleiben unverändert; dieses Repository enthält nur Steuerskripte, Szenario und Ergebnisse.
 
 **Feedback erwünscht:** Bitte als [Issue](../../issues) zu Annahmen, Methode oder Ergebnissen.
+
+## Kurz
+
+- **Rentenalter 66** (ab 2030 +3 Monate pro Jahr, 66 ab 2033) senkt die AHV-Ausgaben in allen drei
+  gerechneten Modellen um rund **3 Mrd. Franken pro Jahr** (real).
+- **OpenAHV** rechnet als einziges offenes Modell auch Einnahmen und Fonds: Mit Rentenalter 66 läge der Fonds
+  2040 bei rund 88 statt 36 % einer Jahresausgabe.
+- In der **Basis** liegen die Ausgaben von OpenAHV, BSV-Basismodell 2025 und den BSV-Finanzperspektiven 2026
+  bis 2040 innerhalb von etwa 1 %. Bei den Finanzen ist OpenAHV günstiger als das BSV (Fonds 2040: 36 statt
+  23 %).
+
+➡ **[Ausführlicher Vergleich OpenAHV – BSV](docs/vergleich_openahv_bsv.md)**
+
+![Vergleich](results/vergleich_openahv_bsv.png)
+
+## Rentenalter 66 im BSV-Basismodell 2025
 
 ![Ergebnis](results/rentenalter66.png)
 
@@ -89,6 +105,7 @@ Zwei Hinweise zum BSV-Code:
 
 ## Weitere Unterlagen
 
+- [Vergleich OpenAHV – BSV](docs/vergleich_openahv_bsv.md): Basis und Rentenalter 66 in OpenAHV, BSV-Basismodell 2025, BSV-Code 2024 und BSV-Finanzperspektiven 2026.
 - [Vergleich BSV-Code 2024 vs. 2025](docs/vergleich_bsv_2024_2025.md): was sich zwischen
   dem Code vom September 2024 (inoffizielle Kopie:
   [Hullow/AHV-AVS-budget](https://github.com/Hullow/AHV-AVS-budget)) und dem Basismodell
